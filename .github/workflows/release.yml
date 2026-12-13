@@ -3,6 +3,12 @@ name: Release APK
 on:
   release:
     types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release-Tag (z.B. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
 
 permissions:
   contents: write
@@ -26,13 +32,16 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build debug APK
-        run: gradle assembleDebug --no-daemon
+        run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: Rename APK
-        run: cp app/build/outputs/apk/debug/app-debug.apk "tinta-${{ github.event.release.tag_name }}.apk"
+        run: |
+          TAG="${{ github.event.release.tag_name || inputs.tag }}"
+          cp app/build/outputs/apk/debug/app-debug.apk "tinta-$TAG.apk"
+          ls -l "tinta-$TAG.apk"
 
       - name: Attach APK to release
         uses: softprops/action-gh-release@v2
         with:
           files: tinta-*.apk
-          tag_name: ${{ github.event.release.tag_name }}
+          tag_name: ${{ github.event.release.tag_name || inputs.tag }}
