@@ -63,7 +63,7 @@ Die Bilder kommen aus der App im Android-Emulator. Für den Status lief ein klei
 
 Die APK liegt nur unter **[Releases](../../releases/latest)**.
 
-1. Auf der Release-Seite `tinta-1.0.0.apk` herunterladen.
+1. Auf der Release-Seite `tinta-v1.0.0.apk` herunterladen.
 2. Die Datei auf dem Handy öffnen.
 3. Android fragt nach der Erlaubnis für unbekannte Apps. Für den Browser oder Dateimanager erlauben.
 4. Installieren und öffnen.
@@ -96,8 +96,10 @@ Kein Router in der Nähe? Dann der Direktmodus. Tinta verbindet sich mit dem Dru
 ```bash
 git clone https://github.com/zzu6404-crypto/tinta-printer.git
 cd tinta-printer
-./gradlew assembleDebug
+gradle assembleDebug   # Gradle 8.7, JDK 17, Android SDK 34
 ```
+
+Es liegt kein Gradle-Wrapper im Repo. Entweder `gradle` direkt nutzen oder einmal `gradle wrapper` ausführen, danach geht auch `./gradlew assembleDebug`.
 
 Die APK liegt danach unter `app/build/outputs/apk/debug/app-debug.apk`.
 
