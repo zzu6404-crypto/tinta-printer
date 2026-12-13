@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad">22dp</dimen>
+    <dimen name="gap_xs">6dp</dimen>
+    <dimen name="gap_s">10dp</dimen>
+    <dimen name="gap">16dp</dimen>
+    <dimen name="gap_l">24dp</dimen>
+    <dimen name="gap_xl">34dp</dimen>
+    <dimen name="radius_card">20dp</dimen>
+    <dimen name="radius_button">14dp</dimen>
+    <dimen name="radius_chip">100dp</dimen>
+    <dimen name="control_height">52dp</dimen>
+</resources>

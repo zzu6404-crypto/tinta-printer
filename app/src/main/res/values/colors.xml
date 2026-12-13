@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="paper">#FAF3E9</color>
+    <color name="paper_deep">#F1E4D3</color>
+    <color name="surface">#FFFDF9</color>
+    <color name="ink">#2B211C</color>
+    <color name="ink_soft">#6B5A4F</color>
+    <color name="ink_faint">#9C8A7C</color>
+    <color name="line">#E7D8C4</color>
+    <color name="clay">#B85C38</color>
+    <color name="clay_dark">#91452A</color>
+    <color name="clay_soft">#F2DFCE</color>
+    <color name="olive">#5E6B4F</color>
+    <color name="olive_soft">#E6E8DB</color>
+    <color name="cream">#FFF8EF</color>
+    <color name="ok">#4E6B4A</color>
+    <color name="warn">#A9762A</color>
+    <color name="warn_soft">#F7E7CC</color>
+    <color name="error">#A2402F</color>
+    <color name="error_soft">#F4DAD4</color>
+    <color name="scrim">#66000000</color>
+</resources>
